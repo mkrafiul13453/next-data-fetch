@@ -1,0 +1,152 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Mouse",
+            "brand": "Logitech",
+            "price": 24.99,
+            "category": "Electronics",
+            "stock": 120,
+            "rating": 4.5,
+            "image": "https://example.com/images/mouse.jpg",
+            "description": "Ergonomic wireless mouse with long battery life."
+            
+        },
+        {
+            "id": 2,
+            "name": "Electrical Keyboard",
+            "brand": "Keychron",
+            "price": 89.99,
+            "category": "Electronics",
+            "stock": 75,
+            "rating": 4.7,
+            "image": "https://example.com/images/keyboard.jpg",
+            "description": "RGB mechanical keyboard with hot-swappable switches."
+        },
+        {
+            "id": 3,
+            "name": "Running Shoes",
+            "brand": "Nike",
+            "price": 120.00,
+            "category": "Footwear",
+            "stock": 60,
+            "rating": 4.6,
+            "image": "https://example.com/images/shoes.jpg",
+            "description": "Lightweight running shoes designed for comfort and speed."
+        },
+        {
+            "id": 4,
+            "name": "Smart Watch",
+            "brand": "Apple",
+            "price": 299.99,
+            "category": "Wearable",
+            "stock": 40,
+            "rating": 4.8,
+            "image": "https://example.com/images/watch.jpg",
+            "description": "Smartwatch with health tracking and notifications."
+        },
+        {
+            "id": 5,
+            "name": "Backpack",
+            "brand": "Herschel",
+            "price": 59.99,
+            "category": "Accessories",
+            "stock": 90,
+            "rating": 4.4,
+            "image": "https://example.com/images/backpack.jpg",
+            "description": "Durable and stylish backpack for daily use."
+        }
+    ],
+    "books": [
+        {
+            "id": 1,
+            "title": "The Loud Forest",
+            "author": "James Carter",
+            "genre": "Mystery",
+            "price": 12.99,
+            "rating": 4.5,
+            "publishedYear": 2020,
+            "image": "https://i.ibb.co/example/book1.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Learning React",
+            "author": "David Miller",
+            "genre": "Programming",
+            "price": 24.99,
+            "rating": 4.8,
+            "publishedYear": 2023,
+            "image": "https://i.ibb.co/example/book2.jpg"
+        },
+        {
+            "id": 3,
+            "title": "The Last Kingdom",
+            "author": "Emma Watson",
+            "genre": "Historical Fiction",
+            "price": 15.50,
+            "rating": 4.3,
+            "publishedYear": 2019,
+            "image": "https://i.ibb.co/example/book3.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Deep Space",
+            "author": "Michael Brown",
+            "genre": "Science Fiction",
+            "price": 18.75,
+            "rating": 4.7,
+            "publishedYear": 2021,
+            "image": "https://i.ibb.co/example/book4.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Mastering JavaScript",
+            "author": "Sarah Johnson",
+            "genre": "Programming",
+            "price": 29.99,
+            "rating": 4.9,
+            "publishedYear": 2024,
+            "image": "https://i.ibb.co/example/book5.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Hidden in the Shadows",
+            "author": "Robert Lee",
+            "genre": "Thriller",
+            "price": 11.99,
+            "rating": 4.1,
+            "publishedYear": 2018,
+            "image": "https://i.ibb.co/example/book6.jpg"
+        },
+        {
+            "id": 7,
+            "title": "The Art of Thinking",
+            "author": "Lisa Green",
+            "genre": "Self Development",
+            "price": 14.99,
+            "rating": 4.6,
+            "publishedYear": 2022,
+            "image": "https://i.ibb.co/example/book7.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Ocean Secrets",
+            "author": "Daniel White",
+            "genre": "Adventure",
+            "price": 16.25,
+            "rating": 4.4,
+            "publishedYear": 2020,
+            "image": "https://i.ibb.co/example/book8.jpg"
+        },
+        {
+            "id": 9,
+            "title": "Python for Data Science",
+            "author": "John Smith",
+            "genre": "Programming",
+            "price": 27.50,
+            "rating": 4.8,
+            "publishedYear": 2023,
+            "image": "https://i.ibb.co/example/book9.jpg"
+        }
+    ]
+}
